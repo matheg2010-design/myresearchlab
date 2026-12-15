@@ -25,6 +25,9 @@
       "inLanguage": "ar",
       "isPartOf": {
         "@id": "https://matheg2010-design.github.io/myresearchlab/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://matheg2010-design.github.io/myresearchlab/statistics.html#breadcrumb"
       }
     },
     {
@@ -41,8 +44,26 @@
       "@type": "Person",
       "@id": "https://matheg2010-design.github.io/myresearchlab/support.html#consultant",
       "name": "محمود محمد عبدالرحيم",
-      "url": "https://matheg2010-design.github.io/myresearchlab/support.html",
+      "url": "https://matheg2010-design.github.io/myresearchlab/support.html#consultant",
       "jobTitle": "مستشار في البحث العلمي والتحليل الإحصائي"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://matheg2010-design.github.io/myresearchlab/statistics.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "بحثي",
+          "item": "https://matheg2010-design.github.io/myresearchlab/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "الأدوات الإحصائية",
+          "item": "https://matheg2010-design.github.io/myresearchlab/statistics.html"
+        }
+      ]
     }
   ]
 }
@@ -621,14 +642,14 @@
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand arabic-heading" href="index.html">بحثي</a>
+            <a class="navbar-brand arabic-heading" href="./">بحثي</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav me-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">الرئيسية</a>
+                        <a class="nav-link" href="./">الرئيسية</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="research-guide.html">الإرشادات</a>
@@ -926,7 +947,7 @@
                 <div class="col-lg-3 col-md-6 mb-4">
                     <h5 style="color: var(--secondary-gold); margin-bottom: 1rem;">روابط سريعة</h5>
                     <ul style="list-style: none; padding: 0;">
-                        <li style="margin-bottom: 0.5rem;"><a href="index.html" style="color: #ccc; text-decoration: none;">الرئيسية</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="./" style="color: #ccc; text-decoration: none;">الرئيسية</a></li>
                         <li style="margin-bottom: 0.5rem;"><a href="research-guide.html" style="color: #ccc; text-decoration: none;">الإرشادات</a></li>
                         <li style="margin-bottom: 0.5rem;"><a href="statistics.html" style="color: #ccc; text-decoration: none;">الإحصاء</a></li>
                         <li style="margin-bottom: 0.5rem;"><a href="support.html" style="color: #ccc; text-decoration: none;">الدعم</a></li>
@@ -935,9 +956,9 @@
                 
                 <div class="col-lg-3 col-md-6 mb-4">
                     <h5 style="color: var(--secondary-gold); margin-bottom: 1rem;">معلومات التواصل</h5>
-                    <p style="color: #ccc; margin-bottom: 0.5rem;"><i class="fas fa-user"></i> محمود محمد عبدالرحيم</p>
-                    <p style="color: #ccc; margin-bottom: 0.5rem;"><i class="fas fa-phone"></i> +96894764758</p>
-                    <p style="color: #ccc; margin-bottom: 0.5rem;"><i class="fas fa-envelope"></i> matheg2010@gmail.com</p>
+                    <p style="color: #ccc; margin-bottom: 0.5rem;"><i class="fas fa-user"></i> <a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="support.html#consultant">محمود محمد عبدالرحيم</a></p>
+                    <p style="color: #ccc; margin-bottom: 0.5rem;"><i class="fas fa-phone"></i> <a dir="ltr" style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="tel:+96894764758">+96894764758</a></p>
+                    <p style="color: #ccc; margin-bottom: 0.5rem;"><i class="fas fa-envelope"></i> <a dir="ltr" style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="mailto:matheg2010@gmail.com">matheg2010@gmail.com</a></p>
                 </div>
                 
                 <div class="col-lg-3 col-md-6 mb-4">
@@ -951,23 +972,17 @@
                 </div>
                 
                 <div class="col-lg-3 col-md-6 mb-4">
-                    <h5 style="color: var(--secondary-gold); margin-bottom: 1rem;">تابعنا</h5>
-                    <div class="social-links">
-                        <a href="#" style="color: #ccc; margin-left: 1rem; text-decoration: none;">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a href="#" style="color: #ccc; margin-left: 1rem; text-decoration: none;">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="#" style="color: #ccc; margin-left: 1rem; text-decoration: none;">
-                            <i class="fab fa-facebook"></i>
-                        </a>
+                    <h5 style="color: var(--secondary-gold); margin-bottom: 1rem;">الاستشارات البحثية</h5>
+                    <div style="display:grid;gap:.5rem;color:#ccc">
+                        <a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="support.html#service">الخدمات والأسعار</a>
+                        <a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="support.html#contact-form">طلب استشارة</a>
+                        <a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="support.html#faq">الأسئلة الشائعة</a>
                     </div>
                 </div>
             </div>
             
             <div class="text-center pt-3 border-top" style="border-color: #444;">
-                <p style="color: #999; margin: 0;">&copy; 2025 - جميع الحقوق محفوظة لمحمود محمد عبد الرحيم</p>
+                <p style="color: #999; margin: 0;">&copy; 2025 - جميع الحقوق محفوظة لمحمود محمد عبدالرحيم</p>
             </div>
         </div>
     </footer>
