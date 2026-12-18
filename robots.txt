@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matheg2010-design.github.io/myresearchlab/sitemap.xml
